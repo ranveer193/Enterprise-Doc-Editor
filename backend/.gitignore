@@ -1,0 +1,12 @@
+.venv/
+.env
+.env.docker
+.env.local
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uploads/
+*.log
+chroma_data/
+db.sqlite3
